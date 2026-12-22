@@ -1,12 +1,13 @@
 {
   "files": {
     "main.css": "/static/css/main.89af1423.css",
-    "main.js": "/static/js/main.1ce87a56.js",
+    "main.js": "/static/js/main.3d3758bc.js",
     "static/js/453.94080bd4.chunk.js": "/static/js/453.94080bd4.chunk.js",
     "static/media/jealous of cats.jpg": "/static/media/jealous of cats.a1ec3dbcb980488b75e3.jpg",
     "static/media/off the record.jpg": "/static/media/off the record.5eb5b424dc1f2c67564f.jpg",
     "static/media/hongkong.JPG": "/static/media/hongkong.a8e875cbb4168da171ad.JPG",
     "static/media/tsukuru.jpg": "/static/media/tsukuru.a295e3f8f639f62b4197.jpg",
+    "static/media/zetsuen.jpg": "/static/media/zetsuen.a326a8be4622de9d0d9e.jpg",
     "static/media/canada.jpg": "/static/media/canada.84f9a5d4725d6a25215e.jpg",
     "static/media/yokushitsu.jpg": "/static/media/yokushitsu.4e8f28f5dd479c59303e.jpg",
     "static/media/rain.jpg": "/static/media/rain.058819183b54b1b92147.jpg",
@@ -14,11 +15,11 @@
     "static/media/a boy.jpg": "/static/media/a boy.fdd1c65a653d13406121.jpg",
     "index.html": "/index.html",
     "main.89af1423.css.map": "/static/css/main.89af1423.css.map",
-    "main.1ce87a56.js.map": "/static/js/main.1ce87a56.js.map",
+    "main.3d3758bc.js.map": "/static/js/main.3d3758bc.js.map",
     "453.94080bd4.chunk.js.map": "/static/js/453.94080bd4.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.89af1423.css",
-    "static/js/main.1ce87a56.js"
+    "static/js/main.3d3758bc.js"
   ]
 }
